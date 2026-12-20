@@ -6,6 +6,7 @@ import purchase_int
 import product_int
 import sales_int
 
+
 def suppliers_entry():
     supplier_int.supplier_entry()
 

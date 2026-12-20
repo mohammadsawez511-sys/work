@@ -32,11 +32,11 @@ def customer_entry():
     L04 = Entry(r,font=("Poppins", 14), width=25)
     L04.grid(row=4,column=1, padx=15, pady=12)
 
-    L5 = Label(r,text="Buy product name  :",font=("Poppins",20, "bold"))
-    L5.grid(row=5,column=0, padx=15, pady=12, sticky="w")
+    # L5 = Label(r,text="Buy product name  :",font=("Poppins",20, "bold"))
+    # L5.grid(row=5,column=0, padx=15, pady=12, sticky="w")
 
-    L05 = Entry(r,font=("Poppins", 14), width=25)
-    L05.grid(row=5,column=1, padx=15, pady=12)
+    # L05 = Entry(r,font=("Poppins", 14), width=25)
+    # L05.grid(row=5,column=1, padx=15, pady=12)
 
     b1 = Button(r,text="SUBMIT",font=("Poppins", 14, "bold"))
     b1.grid(row=6, column=0, columnspan=2, pady=20)
