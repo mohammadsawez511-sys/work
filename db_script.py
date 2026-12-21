@@ -6,6 +6,7 @@ conn = mysql.connector.connect(
         password="bismillah",
         database="MOBILE_SHOP"
         
+        
 )
 
 mycursor=conn.cursor()
